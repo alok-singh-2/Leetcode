@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/alok-singh-2/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/alok-singh-2/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3693-climbing-stairs-ii](https://github.com/alok-singh-2/Leetcode/tree/master/3693-climbing-stairs-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/alok-singh-2/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/alok-singh-2/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/alok-singh-2/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1513-number-of-substrings-with-only-1s](https://github.com/alok-singh-2/Leetcode/tree/master/1513-number-of-substrings-with-only-1s) |
 | [3360-stone-removal-game](https://github.com/alok-singh-2/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/alok-singh-2/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/alok-singh-2/Leetcode/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/alok-singh-2/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/alok-singh-2/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/alok-singh-2/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
 |  |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/alok-singh-2/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/alok-singh-2/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Graph Theory
