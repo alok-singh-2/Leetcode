@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/alok-singh-2/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/alok-singh-2/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/alok-singh-2/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/alok-singh-2/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/alok-singh-2/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/alok-singh-2/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/alok-singh-2/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/alok-singh-2/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/alok-singh-2/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/alok-singh-2/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/alok-singh-2/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [3934-smallest-unique-subarray](https://github.com/alok-singh-2/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Stack
 |  |
