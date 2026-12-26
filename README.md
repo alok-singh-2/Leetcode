@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/alok-singh-2/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3693-climbing-stairs-ii](https://github.com/alok-singh-2/Leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/alok-singh-2/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/alok-singh-2/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/alok-singh-2/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/alok-singh-2/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/alok-singh-2/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/alok-singh-2/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/alok-singh-2/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/alok-singh-2/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Prefix Sum
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/alok-singh-2/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/alok-singh-2/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/alok-singh-2/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/alok-singh-2/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
 |  |
@@ -186,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/alok-singh-2/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/alok-singh-2/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/alok-singh-2/Leetcode/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/alok-singh-2/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
