@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/alok-singh-2/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/alok-singh-2/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3894-traffic-signal-color](https://github.com/alok-singh-2/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/alok-singh-2/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/alok-singh-2/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alok-singh-2/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/alok-singh-2/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/alok-singh-2/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/alok-singh-2/Leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/alok-singh-2/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/alok-singh-2/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
